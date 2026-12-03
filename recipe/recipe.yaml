@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: shapiq
-  version: "1.8.0"
+  version: "1.9.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/shapiq-${{ version }}.tar.gz
-  sha256: e1af659c5a5a0d251e40cd26dda298e532cb0340d66b8db9694ac793135de55a
+  sha256: e446d7422c8f77be7ddfd32db0e6bd2143804d6fe9255a463de4a06f8fd98642
   patches:
     - if: osx
       then:
